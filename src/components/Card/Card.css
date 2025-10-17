@@ -1,0 +1,11 @@
+.project{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family:sans-serif;
+    font-weight: bolder;
+    color:rgb(178, 166, 121);
+    padding: 50px;
+}

@@ -1,0 +1,25 @@
+.main-Wrap{
+  display: flex;
+}
+
+.main{
+  padding-top: 100px;
+  background-color: #13191f;
+  border-radius: 10px;
+  padding: 20px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  width: 300px;
+  height: 200px;
+  margin: auto;
+}
+
+.main-Wrap{
+  display: flex;
+}
+
+.child{
+  text-align: center;
+}

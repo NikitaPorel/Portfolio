@@ -1,0 +1,26 @@
+.footer{
+    background: rgb(16, 15, 15);
+    height: 1rem;
+    width: 90vw;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 300;
+    font-size: small;
+}
+
+@media screen and (max-width:840px){
+    .footer{
+        width: 85vw;
+    }
+}
+
+@media screen and (max-width:585){
+    .footer{
+        width: 85vw;
+    }
+}
+

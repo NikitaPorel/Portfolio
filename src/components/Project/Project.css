@@ -1,0 +1,49 @@
+#projectPage{
+    min-height: clac(30vh - 4rem);
+    width: 90vw;
+    max-width: 60rem;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    padding-top: 0.5rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.project{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family:sans-serif;
+    font-weight: bolder;
+    color:rgb(178, 166, 121);
+    padding: 50px;
+}
+
+.main{
+  background-color: #363434;
+  border-radius: 10px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  width: 400px;
+  height: 420px;
+  margin: auto;
+}
+
+.main-Wrap{
+  display: flex;
+}
+
+.child{
+  text-align: center;
+  padding: 20px;
+}
+
+.tech{
+    color: rgb(18, 13, 20);
+    font-size: 18px;
+}

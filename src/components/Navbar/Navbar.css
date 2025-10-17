@@ -1,0 +1,139 @@
+.logo{
+    width: 55px;
+    height: 45px;
+    object-fit: cover;
+}
+
+.navbar{
+    background: rgb(29, 27, 27);
+    height: 2rem;
+    width: 90vw;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+}
+
+.navMenuListItem{
+    margin: 1rem;
+    cursor: pointer;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.navMenuListItem:hover{
+    color: red;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid red;
+}
+
+.navMenuBtn{
+    background: rgb(18, 1, 1);
+    height: 40px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1rem;
+    border-radius: 2rem;
+    font-size: 18px;
+    font-weight: 300;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.navMenuBtn:hover {
+    margin: 1rem 0;
+    color: black;
+    font-weight: 700;
+    background-color: rgb(241, 237, 241);
+    border-top-left-radius: 3px solid rgb(25, 2, 2);
+    border-top-right-radius: 3px solid rgb(25, 2, 2);
+    border-bottom-left-radius: 3px solid rgb(25, 2, 2);
+    border-bottom-right-radius: 3px solid rgb(25, 2, 2);
+}
+
+.active{
+    color: red;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid red;
+}
+
+.menu{
+    position: absolute;
+    top: 5rem;
+    left: 2rem;
+    z-index: 2;
+    display: none;
+    /* display: flex; */
+    flex-direction: column;
+    height: fit-content;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: oblique;
+    padding: 2rem;
+    min-width: 5rem;
+    background: rgb(17, 1, 1);
+    border-radius: 1rem;
+}
+
+.mobMenu{
+    display: none;
+    right: 2rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+.mobMenu:hover{
+    background-color: rgb(104, 17, 22);
+}
+.ListItem{
+    color: rgb(244, 240, 240);
+    padding: 0.5rem 2rem;
+    margin: 0.25rem;
+    background: rgb(30, 30, 30);
+}
+
+@media screen and (max-width:840px){
+    .navMenuListItem{
+        margin: 0.5rem;
+    }
+    .navbar{
+        width: 85vw;
+    }
+}
+
+@media screen and (max-width: 720px){
+    .mobMenu{
+        display: flex;
+    }
+    .menu{
+        display: flex;
+    }
+    .navMenu{
+        display: none;
+    }
+    .navMenuBtn{
+        display:none;
+    }
+}
+
+@media screen and (max-width: 585px){
+
+}
+
+@media screen and (max-width:425px){
+    .navMenuListItem{
+        margin: 0.5rem;
+    }
+    .navMenuBtn{
+        height: 2rem;
+        width: 1.5rem;
+    }
+}
